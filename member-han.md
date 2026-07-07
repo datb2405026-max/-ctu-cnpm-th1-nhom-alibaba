@@ -1,0 +1,4 @@
+# Gioi thieu thanh vien
+Ten: Lam Gia Han
+MSSV: B2405028
+Vai tro trong nhom: Developer
