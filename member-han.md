@@ -2,3 +2,5 @@
 Ten: Lam Gia Han
 MSSV: B2405028
 Vai tro trong nhom: Developer
+## So thich
+- Xem phim, tim hieu cong nghe mới
